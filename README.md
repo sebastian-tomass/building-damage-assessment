@@ -57,20 +57,9 @@ Precision, recall and F1 relate to badly damaged buildings. Balanced accuracy is
 
 The forest failed to identify 69 of 148 badly damaged, four of four lightly damaged and one of four completely destroyed buildings. The final two categories are too small for a reliable analysis of damage severity. Forest model outputs are not normalised. Of the 35 test tiles, only 12 contained a damaged building. Furthermore, 105 positive predictions originated from just 2 tiles. Both satellite collection instances are present in both the training and validation groups. All 156 test positives originated from one satellite collection instance. These findings concern manually checked, annotated buildings in Florence. It is unclear how well models would perform in another hurricane, for a different satellite collection or in a different area. [Full-precision results](results/historical_holdout_metrics.csv) · [Confusion matrices](results/confusion_matrices.png) · [Spatial summary](results/split_summary.json)
 
-## Map the predictions in ArcGIS Pro
+## ArcGIS Pro
 
-The ArcPy run on UCL Desktop assigned every building to one cell using its projected centroid. The forest misclassified 154 of 717 buildings (21.48%) and missed 74 of 156 actually damaged buildings (47.44%). Of 33 occupied cells, 19 had at least 10 buildings and only four had at least 10 damaged buildings. That difference limits how finely we can compare missed damage across the region. [ArcGIS run summary](results/arcgis/run_summary.txt)
-
-To reproduce the maps, transfer the ArcPy script and GeoJSON together to a Windows desktop with ArcGIS Pro. Keep both files in the same folder and run the script from the Python Window in a saved ArcGIS Pro project. The final spatial layout includes an aerial basemap added for geographic context. The model used paired xBD imagery. [ArcPy script](arcgis_analysis.py) · [Prediction polygons](results/held_out_predictions.geojson)
-
-<details>
-<summary>Inspect the GeoJSON manually in ArcGIS Pro</summary>
-
-1. Transfer [held_out_predictions.geojson](results/held_out_predictions.geojson) to a folder accessible from the UCL Citrix Windows desktop. Keep the `.geojson` extension. Only this file is needed for the prediction layer.
-2. In ArcGIS Pro, open a map. Under **Analysis → Tools**, run **JSON To Features** with the transferred file, **Polygon** geometry, and an output such as `florence_predictions` in the project geodatabase. [Esri tool documentation](https://pro.arcgis.com/en/pro-app/latest/tool-reference/conversion/json-to-features.htm)
-3. **Verify the import.** Expect **717 polygons**, 717 distinct `building_id` values, WGS 1984, and an extent of about **79.052°W–77.862°W, 33.616°N–34.892°N** in geographic coordinates. Zoom to the layer on a basemap. In the attribute table, `correct = 0` should select **154 errors**. Frequencies of `error_type` should be TN **481**, FP **80**, FN **74**, TP **82**. Clear any selection before checking the total.
-4. **Compare and interpret.** Duplicate the layer and symbolise `actual_damage` and `predicted_damage` using the same two colours and extent. For an error map, symbolise `error_type` with distinct colours for missed damage (FN) and false alerts (FP), and neutral fills for correct predictions. Use `building_id` and `tile_id` to inspect the source image pair for an example of each error. Use the imagery to assess whether visible cloud, shadows or a local offset might explain an error cluster. [Esri unique-value symbology](https://pro.arcgis.com/en/pro-app/latest/help/mapping/layer-properties/unique-value.htm)
-5. For the portfolio, export a layout with a title identifying Hurricane Florence and the previously observed holdout, a legend, scale bar and source credits. Record the acceptance counts and one observation from the map.
+The ArcPy assigned every building to one cell using its projected centroid. The forest misclassified 154 of 717 buildings (21.48%) and missed 74 of 156 actually damaged buildings (47.44%). Of 33 occupied cells, 19 had at least 10 buildings and only four had at least 10 damaged buildings. That difference limits how finely we can compare missed damage across the region. [ArcGIS run summary](results/arcgis/run_summary.txt)
 
 ## Attribution
 
