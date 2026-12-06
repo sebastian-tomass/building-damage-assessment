@@ -1,0 +1,23 @@
+/data/
+/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+/.pytest_cache/
+*.joblib
+*.pkl
+*.gdb/
+/results/eligible_buildings.csv
+/results/.matplotlib/
+.Rhistory
+
+# Local ArcGIS projects, original Citrix logs and working exports.
+# The reviewed maps and the path-free run record live in results/arcgis/.
+arcgis_runs/
+*.aprx
+*.aprx.bak
+/run_summary.txt
+/damage_comparison*.pdf
+/spatial_errors*.pdf
+/held_out_predictions.geojson
