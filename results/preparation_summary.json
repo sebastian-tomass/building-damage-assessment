@@ -1,0 +1,68 @@
+{
+  "eligible_buildings": 3859,
+  "eligible_tiles": 169,
+  "labels_by_alignment_status": {
+    "ok": {
+      "destroyed": 45,
+      "major-damage": 783,
+      "minor-damage": 116,
+      "no-damage": 3413,
+      "un-classified": 216
+    },
+    "shift_suspected": {
+      "destroyed": 1,
+      "major-damage": 86,
+      "minor-damage": 6,
+      "no-damage": 1261,
+      "un-classified": 86
+    },
+    "weak_match": {
+      "destroyed": 8,
+      "major-damage": 376,
+      "minor-damage": 10,
+      "no-damage": 15,
+      "un-classified": 24
+    }
+  },
+  "labels_by_preparation_outcome": {
+    "alignment": {
+      "destroyed": 9,
+      "major-damage": 462,
+      "minor-damage": 16,
+      "no-damage": 1276
+    },
+    "eligible": {
+      "destroyed": 44,
+      "major-damage": 689,
+      "minor-damage": 98,
+      "no-damage": 3028
+    },
+    "pixel_footprint_mismatch": {
+      "major-damage": 22,
+      "minor-damage": 4,
+      "no-damage": 81
+    },
+    "tile_boundary": {
+      "destroyed": 1,
+      "major-damage": 72,
+      "minor-damage": 14,
+      "no-damage": 304
+    },
+    "unclassified": {
+      "un-classified": 326
+    }
+  },
+  "raw_labels": {
+    "destroyed": 54,
+    "major-damage": 1245,
+    "minor-damage": 132,
+    "no-damage": 4689,
+    "un-classified": 326
+  },
+  "tiles_by_alignment_status": {
+    "ok": 175,
+    "shift_suspected": 75,
+    "weak_match": 69
+  },
+  "tiles_checked": 319
+}

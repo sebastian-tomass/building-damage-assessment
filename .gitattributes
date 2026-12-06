@@ -1,0 +1,4 @@
+# Preserve reference output bytes and the archived SHA-256 checksums on Windows.
+historical/v1/** -text
+results/** -text
+*.csv -text whitespace=cr-at-eol

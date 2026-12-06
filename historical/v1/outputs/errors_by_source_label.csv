@@ -1,0 +1,13 @@
+model,source_label,support,errors
+dummy,destroyed,4,4
+dummy,major-damage,165,165
+dummy,minor-damage,4,4
+dummy,no-damage,627,0
+logistic_regression,destroyed,4,2
+logistic_regression,major-damage,165,71
+logistic_regression,minor-damage,4,3
+logistic_regression,no-damage,627,186
+random_forest,destroyed,4,1
+random_forest,major-damage,165,78
+random_forest,minor-damage,4,4
+random_forest,no-damage,627,87

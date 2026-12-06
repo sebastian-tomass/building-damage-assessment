@@ -1,0 +1,13 @@
+ArcGIS Pro 3.5.3
+Project: FlorenceReview.aprx
+Input: held_out_predictions.geojson
+Geodatabase: florence.gdb
+Imported 717 unique polygons, 35 tiles, nine source fields. WKID 4326 extent (west, south, east, north): (-79.05174875399996, 33.61601476800007, -77.86231933199997, 34.892473100000075).
+WGS84 and UTM 17N polygon checks passed. Four review layers added.
+2000 m grid: 54 columns x 73 rows; 33 occupied cells.
+Cells meeting the error denominator minimum (10 buildings): 19.
+Cells meeting the FN denominator minimum (10 damaged): 4.
+Assigned once: 717 buildings; TN=481, FP=80, FN=74, TP=82.
+Overall error: 21.48%. False-negative rate: 47.44%.
+Exported: damage_comparison.pdf
+Exported: spatial_errors.pdf

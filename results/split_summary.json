@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "cross_tile_footprints_within_1m": 0,
+  "holdout_min_train_distance_m": 42.00871994154882,
+  "holdout_median_train_distance_m": 347.2099707574771,
+  "holdout_within_100m_train": 31,
+  "holdout_within_500m_train": 535,
+  "geojson_extent_west_south_east_north": [
+    -79.051748754187,
+    33.61601476824472,
+    -77.86231933221454,
+    34.89247310029177
+  ],
+  "splits": {
+    "train": {
+      "buildings": 2918,
+      "tiles": 134,
+      "damaged": 624
+    },
+    "test": {
+      "buildings": 717,
+      "tiles": 35,
+      "damaged": 156
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "clipped_pixel_footprints": 72,
+  "destroyed": 54,
+  "eligible_buildings": 4250,
+  "excluded_alignment": 1763,
+  "excluded_pixel_footprint_mismatch": 107,
+  "major-damage": 1245,
+  "minor-damage": 132,
+  "no-damage": 4689,
+  "ok_tiles": 175,
+  "shift_suspected_tiles": 75,
+  "tiles_checked": 319,
+  "un-classified": 326,
+  "weak_match_tiles": 69
+}
